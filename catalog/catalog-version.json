@@ -1,20 +1,20 @@
 {
   "feedVersion": 1,
-  "buildId": "2026-12-21T14:02:35Z",
-  "catalogCommit": "f9ef31a8228ae9715cf712673ce8be04e76be8f8",
+  "buildId": "2026-12-22T14:04:08Z",
+  "catalogCommit": "4b6ca6e7fd31874147e1a2197159393635e1c7cb",
   "catalogFile": "catalog/catalog.json",
-  "sha256": "df1a31d5ae33be08dd9025666f2bdcc9c40e9f2ed5e54cc4041225e8d85a7cc2",
-  "sizeBytes": 5381849,
+  "sha256": "e255e4362d842b84c7920437fee157fd94498441f3d0c5742b0e72622e033e68",
+  "sizeBytes": 5424397,
   "schemaVersion": 3,
-  "publishedAt": "2026-12-21T14:04:56Z",
+  "publishedAt": "2026-12-22T14:06:23Z",
   "counts": {
     "manufacturers": 782,
-    "plugins": 10099,
+    "plugins": 10107,
     "tier1Plugins": 4696
   },
   "endpoints": {
-    "jsdelivrPinned": "https://cdn.jsdelivr.net/gh/thelukehendy/daw-plugin-manager-catalog@f9ef31a8228ae9715cf712673ce8be04e76be8f8/catalog/catalog.json",
-    "rawPinned": "https://raw.githubusercontent.com/thelukehendy/daw-plugin-manager-catalog/f9ef31a8228ae9715cf712673ce8be04e76be8f8/catalog/catalog.json",
-    "rawGithub": "https://raw.githubusercontent.com/thelukehendy/daw-plugin-manager-catalog/f9ef31a8228ae9715cf712673ce8be04e76be8f8/catalog/catalog.json"
+    "jsdelivrPinned": "https://cdn.jsdelivr.net/gh/thelukehendy/daw-plugin-manager-catalog@4b6ca6e7fd31874147e1a2197159393635e1c7cb/catalog/catalog.json",
+    "rawPinned": "https://raw.githubusercontent.com/thelukehendy/daw-plugin-manager-catalog/4b6ca6e7fd31874147e1a2197159393635e1c7cb/catalog/catalog.json",
+    "rawGithub": "https://raw.githubusercontent.com/thelukehendy/daw-plugin-manager-catalog/4b6ca6e7fd31874147e1a2197159393635e1c7cb/catalog/catalog.json"
   }
 }
